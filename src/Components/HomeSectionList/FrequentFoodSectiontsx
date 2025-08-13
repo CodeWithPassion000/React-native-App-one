@@ -1,0 +1,15 @@
+import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import FrequentFood from './FrequentFood';
+
+const FrequentFoodSection = () => {
+  return (
+    <View>
+      <FrequentFood />
+    </View>
+  );
+};
+
+export default FrequentFoodSection;
+
+const styles = StyleSheet.create({});
